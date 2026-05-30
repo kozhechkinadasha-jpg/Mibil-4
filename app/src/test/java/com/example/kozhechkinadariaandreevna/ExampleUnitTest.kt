@@ -1,4 +1,4 @@
-package com.example.fominapolinaalekseevna
+package com.example.kozhechkinadariaandreevna
 
 import org.junit.Test
 

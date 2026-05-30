@@ -1,3 +1,29 @@
 <resources>
-    <string name="app_name">Fomina Polina Alekseevna</string>
+    <string name="app_name">Kozhechkina Daria Andreevna</string>
+    <string name="start_service">Запустить сервис учёта</string>
+    <string name="second_activity_title">Зоопарк — задание 2</string>
+    <string name="info_fragment_label">Справочник животных</string>
+    <string name="open_other_fragment">К справочнику</string>
+    <string name="back">Назад</string>
+    <string name="hint_date">Дата наблюдения</string>
+    <string name="hint_time">Время кормления</string>
+    <string name="hint_custom_result">Заметка о животном</string>
+    <string name="open_date_picker">Выбрать дату</string>
+    <string name="open_time_picker">Выбрать время</string>
+    <string name="open_alert_dialog">AlertDialog</string>
+    <string name="open_custom_dialog">Свой диалог</string>
+    <string name="hint_custom_dialog_input">Имя или вид животного</string>
+    <string name="ok">ОК</string>
+    <string name="cancel">Отмена</string>
+    <string name="alert_title">Перейти в зоопарк?</string>
+    <string name="alert_message">Открыть SecondActivity с задачами и фото животных?</string>
+    <string name="go_second_activity">Да</string>
+    <string name="run_three_sequential">3 ухода последовательно</string>
+    <string name="run_two_parallel">2 вольера параллельно</string>
+    <string name="load_random_dog">Загрузить фото животного (woof.json)</string>
+    <string name="dog_image_content_description">Фото животного</string>
+    <string name="task_done_line">Уход за животным %d выполнен</string>
+    <string name="parallel_line">Вольер %s — уход выполнен</string>
+    <string name="dog_decode_error">Не удалось показать фото</string>
+    <string name="dog_network_error">Ошибка загрузки фото</string>
 </resources>

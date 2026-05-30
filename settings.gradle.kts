@@ -19,5 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Fomina Polina Alekseevna"
+rootProject.name = "Kozhechkina Daria Andreevna"
 include(":app")

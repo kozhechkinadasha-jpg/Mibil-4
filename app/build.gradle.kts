@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "com.example.fominapolinaalekseevna"
+    namespace = "com.example.kozhechkinadariaandreevna"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.example.fominapolinaalekseevna"
+        applicationId = "com.example.kozhechkinadariaandreevna"
         minSdk = 24
         targetSdk = 35
         versionCode = 1
@@ -47,6 +47,8 @@ dependencies {
     implementation(libs.material)
     implementation(libs.androidx.activity)
     implementation(libs.androidx.constraintlayout)
+    // Явная зависимость: WorkManager (каталог иногда не резолвится в IDE как libs.androidx.work.runtime.ktx)
+    implementation("androidx.work:work-runtime-ktx:2.9.0")
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)

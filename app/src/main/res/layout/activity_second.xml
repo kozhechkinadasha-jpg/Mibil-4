@@ -1,56 +1,61 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:fillViewport="true"
     tools:context=".SecondActivity">
 
     <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="match_parent"
+        android:layout_height="wrap_content"
         android:orientation="vertical"
-        android:gravity="center">
-        <ImageView
-            android:layout_width="100dp"
-            android:layout_height="100dp"
-            app:srcCompat="@android:drawable/ic_menu_edit"
-            tools:ignore="MissingConstraints" />
-        <TextView
+        android:padding="16dp">
+
+        <Button
+            android:id="@+id/buttonSequential"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Данные студента:"
-            android:layout_marginTop="20dp"
-            android:gravity="center"/>
-        <TextView
-            android:id="@+id/fioTextView"
-            android:layout_width="match_parent"
-            android:layout_height="48dp"
-            android:layout_marginTop="20dp"
-            android:gravity="center"
-            android:hint="ФИО:"/>
-        <TextView
-            android:id="@+id/groupTextView"
-            android:layout_width="match_parent"
-            android:layout_height="48dp"
-            android:layout_marginTop="20dp"
-            android:gravity="center"
-            android:hint="Номер группы:"/>
-        <TextView
-            android:id="@+id/ageTextView"
-            android:layout_width="match_parent"
-            android:layout_height="48dp"
-            android:layout_marginTop="20dp"
-            android:gravity="center"
-            android:hint="Возраст:"/>
-        <TextView
-            android:id="@+id/markTextView"
-            android:layout_width="match_parent"
-            android:layout_height="48dp"
-            android:layout_marginTop="20dp"
-            android:gravity="center"
-            android:hint="Желаемая оценка:"/>
-    </LinearLayout>
+            android:text="@string/run_three_sequential" />
 
-</androidx.constraintlayout.widget.ConstraintLayout>
+        <TextView
+            android:id="@+id/textSequentialResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textAppearance="?attr/textAppearanceBodySmall"
+            tools:text="" />
+
+        <Button
+            android:id="@+id/buttonParallel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/run_two_parallel" />
+
+        <TextView
+            android:id="@+id/textParallelResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textAppearance="?attr/textAppearanceBodySmall"
+            tools:text="" />
+
+        <Button
+            android:id="@+id/buttonLoadDog"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/load_random_dog" />
+
+        <ImageView
+            android:id="@+id/imageDog"
+            android:layout_width="match_parent"
+            android:layout_height="240dp"
+            android:layout_marginTop="12dp"
+            android:contentDescription="@string/dog_image_content_description"
+            android:scaleType="centerCrop"
+            tools:ignore="ImageContrastCheck" />
+    </LinearLayout>
+</ScrollView>

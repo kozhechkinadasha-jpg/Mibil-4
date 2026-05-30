@@ -2,4 +2,7 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="animal_primary">#FF558B2F</color>
+    <color name="animal_primary_dark">#FF33691E</color>
+    <color name="animal_secondary">#FF8D6E63</color>
 </resources>
